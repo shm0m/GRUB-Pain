@@ -33,7 +33,7 @@ C, x86 assembly, GNU Make, QEMU
 
 ## Authors
 
-Shaima DEROUICH  
+Shaïma  
 Andy ANDRIAMANGA  
 Matéo DEROUBAIX
 
