@@ -15,7 +15,7 @@ https://github.com/user-attachments/assets/ead4596f-9346-4171-952d-075466c48215
 
 2. Run the ISO with qemu:
    ```bash
-   qemu-system-x86_64 -cdrom iso/painos.iso -m 512
+   qemu-system-x86_64 -cdrom painos.iso -m 512
    ```
 
 ## Built with
