@@ -1,19 +1,10 @@
 # GRUB-Pain
 
-A GRUB written from scratch, which hands over to a real Linux kernel. The point is to prove that it works.
-
-The bootloader starts in Real Mode, switches the CPU to Protected Mode, sets up physical memory, then passes control to an authentic Linux kernel — no existing bootloader involved at any step.
+A small 32-bit x86 kernel written in assembly and booted by GRUB: screen output and keyboard input. The GRUB menu also boots a Linux.
 
 ## Demo
 
 https://github.com/user-attachments/assets/ead4596f-9346-4171-952d-075466c48215
-
-## Boot sequence
-
-1. BIOS loads the bootloader from the first sector
-2. Real Mode → Protected Mode switch (GDT set up, segment registers reloaded)
-3. Physical memory allocation
-4. Handover to the Linux kernel
 
 ## Getting Started
 
@@ -29,7 +20,7 @@ https://github.com/user-attachments/assets/ead4596f-9346-4171-952d-075466c48215
 
 ## Built with
 
-C, x86 assembly, GNU Make, QEMU
+x86 assembly, GNU Make, QEMU
 
 ## Authors
 
